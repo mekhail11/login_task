@@ -1,0 +1,20 @@
+body {
+    background: #f5f6fa;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    width: 450px;
+    text-align: center;
+}
+
+.logout-btn {
+    margin-top: 20px;
+}
